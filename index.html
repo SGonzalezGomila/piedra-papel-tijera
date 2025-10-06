@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Piedra, Papel o Tijera</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Piedra, Papel o Tijera</h1>
+
+  <div class="opciones">
+    <img src="img/piedra.jpg" alt="Piedra" onclick="jugar('piedra')">
+    <img src="img/papel.webp" alt="Papel" onclick="jugar('papel')">
+    <img src="img/tijera.png" alt="Tijera" onclick="jugar('tijera')">
+  </div>
+
+  <div id="resultado"></div>
+
+  <div id="contador">
+    🧍 Usuario: <strong>0</strong> | 💻 Computadora: <strong>0</strong>
+  </div>
+
+  <button onclick="reiniciarJuego()">Reiniciar</button>
+
+  <script src="main.js"></script>
+</body>
+</html>
